@@ -1,0 +1,9 @@
+*.o
+*.swp
+*~
+build/
+shellforge
+fd_demo
+pipe_demo
+pipeline_demo
+memory_layout
